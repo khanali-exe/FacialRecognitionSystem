@@ -1,0 +1,36 @@
+# Large model files (too big for GitHub)
+*.yml
+*.pkl
+
+# Backup files
+*_backup.*
+
+# Training data (contains personal images)
+training_data/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
